@@ -1,0 +1,11 @@
+High CPU Usage Procedure
+Use when CPU usage is consistently above 90%.
+
+
+Steps:
+1. Identify which service is consuming CPU.
+2. Check recent deployments or traffic spikes.
+3. Scale up instances if needed.
+4. Restart or throttle heavy processes.
+5. Monitor CPU after changes.
+6. Alert engineering if issue persists.

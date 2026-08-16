@@ -1,0 +1,9 @@
+Network Latency Procedure Use when requests are slow or timing out. 
+
+Steps: 
+1. Check network monitoring tools. 
+2. Identify affected regions or services. 
+3. Test internal service connectivity. 
+4. Restart network-dependent services if needed. 
+5. Scale infrastructure if traffic is high. 
+6. Escalate to infrastructure team.

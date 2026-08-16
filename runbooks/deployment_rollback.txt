@@ -1,0 +1,12 @@
+Deployment Rollback Procedure 
+
+Use when productoin errors increase shortly after a deployment 
+
+Steps: 
+1. Confirm when the deployment occured. 
+2. Compare deployment time with error increase
+3. Capture application logs and metrics. 
+4. Pause additionla deployments.
+5. Roll back to the last known tsable version. 
+6. Monitor HTTP errors, CPU, memory, and latency. 
+7. Notify engineering and business stakeholders. 

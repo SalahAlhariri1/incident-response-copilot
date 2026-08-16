@@ -1,0 +1,12 @@
+Authentication Security Incident Procedure 
+
+Use when suspicious login activity is detected. 
+
+
+Steps: 
+1. Identify affected user accounts. 
+2. Check login IP addresses and locations. 
+3. Force password reset if needed. 
+4. Revoke active sessions. 
+5. Enable additional security checks. 
+6. Escalate to security team.

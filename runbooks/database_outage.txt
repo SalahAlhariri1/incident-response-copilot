@@ -1,0 +1,13 @@
+Database Outage Procedure
+
+Use when database is unreachable or timing out. 
+
+Steps. 
+
+1. Check database health dashboard. 
+2. Verify network connectivity
+3. Restart database service if needed. 
+4. Check for connection pool exhaustion. 
+5. Failover to replica if available. 
+6. Notify engineering and on-call team. 
+
